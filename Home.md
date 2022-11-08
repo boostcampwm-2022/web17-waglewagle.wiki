@@ -5,4 +5,4 @@
 
 # 그라운드 룰
 
-[팀 undefined 역할](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%ED%8C%80-undefined-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+[팀 undefined 규칙](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%ED%8C%80-undefined-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
