@@ -1,1 +1,2 @@
-Welcome to the web17-waglewagle wiki!
+# 데일리스크럼
+# 그라운드 룰
