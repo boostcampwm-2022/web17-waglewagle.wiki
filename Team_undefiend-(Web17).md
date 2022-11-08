@@ -1,7 +1,7 @@
 # ⚙️ 팀 환경 설정
 
 [팀 undefined 역할 2022.11.08.](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%ED%8C%80-undefined-%EC%97%AD%ED%95%A0)  
-[팀 undefined 그라운드 룰 2022.11.08.](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%ED%8C%80-undefined-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+[팀 undefined 그라운드 룰 2022.11.08.](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%ED%8C%80-undefined-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
 [팀 undefined 개발 환경과 코딩 컨벤션 2022.11.08.](https://enormous-iguanadon-33a.notion.site/undefined-2022-11-08-4ae811f0c30444bfa8dbc09853ce00d7)
 
 # 🧘 데일리스크럼
