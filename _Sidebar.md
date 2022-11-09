@@ -1,2 +1,14 @@
 <h1><a href="https://enormous-iguanadon-33a.notion.site/Web17_undefined-2ae4ed3b6f6f46aaab80cd84e1eb93ef">Team undefined</a></h1>
-<h1>팀 문화</h1>
+<h1>팀 문화 & 규칙</h1>
+  <ul>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-07-35c26baeac36434cbe2e3cc58454575a">역할</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-07-33da4cb11203488a9f422dccf4d10cb4">팀 규칙</a></li>
+    <li><a href="">개발환경과 코딩 컨벤션(미완)</a></li>
+  </ul>
+<h1>와글와글 소개</h1>
+  <ul>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-08-80b9365099df4e30a88f13cc6e095cb2">기획서</a></li>
+    <li><a href="">디자인(미안)</a></li>
+    <li><a href="">Feature List(미완)</a></li>
+  </ul>
+<h1>회의록</h1>
