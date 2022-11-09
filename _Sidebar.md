@@ -19,3 +19,11 @@
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-1589e9770d674732b5a1ec11b35cd97f">Day03</a></li>
     </ul>
   </details>
+<h1>데일리스크럼</h1>
+  <details>
+    <summary>Week 01</summary>
+    <ul>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-02-d3e13d11061a4e28a9e8d0ab6ae6de1e">Day02</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-c44cac97ddb84e23a8a94c88ecc75c4b">Day03</a></li>
+    </ul>
+  </details>
