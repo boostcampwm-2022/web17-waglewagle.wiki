@@ -12,7 +12,7 @@
 
 # 🗣️ 회의록
 
-[Day02. 팀 그라운드 룰, 프로젝트 주제, 핵심 기능 선정](https://enormous-iguanadon-33a.notion.site/Day-02-f7ead3e62a184cc78f262b792dcbebe8)
+[Day02. 팀 그라운드 룰, 프로젝트 주제, 핵심 기능 선정](https://enormous-iguanadon-33a.notion.site/Day-02-f7ead3e62a184cc78f262b792dcbebe8)  
 [Day03. 기술 공유, 와이어프레임 작성](https://enormous-iguanadon-33a.notion.site/Day-03-1589e9770d674732b5a1ec11b35cd97f)
 
 # 🎨 설계
