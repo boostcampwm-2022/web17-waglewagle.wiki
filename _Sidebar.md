@@ -12,3 +12,10 @@
     <li><a href="">Feature List(미완)</a></li>
   </ul>
 <h1>회의록</h1>
+  <details>
+    <summary>Week 01</summary>
+    <ul>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-02-f7ead3e62a184cc78f262b792dcbebe8">Day02</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-1589e9770d674732b5a1ec11b35cd97f">Day03</a></li>
+    </ul>
+  </details>
