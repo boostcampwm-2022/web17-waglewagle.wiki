@@ -8,6 +8,7 @@
 
 ## Week01.
 [Day02. 회의를 할 때, 종종 정해둔 회의 범위를 벗어난다.](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/Day-02.-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+[Day03. 함축 언어 사용시 조심하자](https://enormous-iguanadon-33a.notion.site/Day-03-c44cac97ddb84e23a8a94c88ecc75c4b)
 
 # 🎨 설계
 
