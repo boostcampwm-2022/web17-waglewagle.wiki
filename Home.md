@@ -2,15 +2,17 @@
 <h1>팀 문화 & 규칙</h1>
   <ul>
     <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-07-35c26baeac36434cbe2e3cc58454575a">팀 역할</a></li>
-    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-07-33da4cb11203488a9f422dccf4d10cb4">그라운드 룰</a></li>
-    <li><a href="">개발환경과 코딩 컨벤션</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-10-33da4cb11203488a9f422dccf4d10cb4">그라운드 룰</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-10-4ae811f0c30444bfa8dbc09853ce00d7">개발환경과 코딩 컨벤션</a></li>
   </ul>
-<h1>와글와글 소개</h1>
+<h1>프로젝트 소개</h1>
   <ul>
-    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-08-80b9365099df4e30a88f13cc6e095cb2">기획서</a></li>
-    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-08-80b9365099df4e30a88f13cc6e095cb2">기능 명세서</a></li>
-    <li><a href="">와이어프레임</a></li>
-    <li><a href="">Feature List</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-08-80b9365099df4e30a88f13cc6e095cb2">와글와글 기획서</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/ac45cde151244d368a8d9af8580bf69d">와글와글 기술 명세서</a></li>
+    <li><a href="https://www.figma.com/file/knXBuISIcLpyCXRvPpSgPI/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EA%B8%B0%ED%9A%8D%EC%84%9C?node-id=0%3A1&t=4oNhm50y8EHSViC6-0"/>와글와글 기획서 피그마</a></li>
+    <li><a href="https://www.figma.com/file/4PGWOtRxC7JEnVcCLNHkZb/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0%3A1&t=yQYhyx45UD2AgizB-0">와글와글 와이어프레임</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-Feature-List-02ed1269361a44d1b806523f1b2f2300">와글와글 Feature List</a></li>
+    <li><a href="https://docs.google.com/spreadsheets/d/19_-njAe4ian8maKdF2sZPWeppiq4sHNqvRDEOaDxNIg/edit#gid=0">와글와글 Feature List Backlog(미완)</a></li>
   </ul>
 <h1>회의록</h1>
   <details>
