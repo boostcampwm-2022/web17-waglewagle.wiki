@@ -1,17 +1,20 @@
 <h1><a href="https://enormous-iguanadon-33a.notion.site/Web17_undefined-2ae4ed3b6f6f46aaab80cd84e1eb93ef">Team undefined</a></h1>
-<h1>팀 문화 & 규칙</h1>
+<h1>📏 팀 문화 & 규칙</h1>
   <ul>
-    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-07-35c26baeac36434cbe2e3cc58454575a">역할</a></li>
-    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-07-33da4cb11203488a9f422dccf4d10cb4">팀 규칙</a></li>
-    <li><a href="">개발환경과 코딩 컨벤션(미완)</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-07-35c26baeac36434cbe2e3cc58454575a">팀 역할</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-10-33da4cb11203488a9f422dccf4d10cb4">그라운드 룰</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-10-4ae811f0c30444bfa8dbc09853ce00d7">개발환경과 코딩 컨벤션</a></li>
   </ul>
-<h1>와글와글 소개</h1>
+<h1>🗺️ 프로젝트 소개</h1>
   <ul>
-    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-08-80b9365099df4e30a88f13cc6e095cb2">기획서</a></li>
-    <li><a href="">디자인(미안)</a></li>
-    <li><a href="">Feature List(미완)</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-08-80b9365099df4e30a88f13cc6e095cb2">와글와글 기획서</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/ac45cde151244d368a8d9af8580bf69d">와글와글 기술 명세서</a></li>
+    <li><a href="https://www.figma.com/file/knXBuISIcLpyCXRvPpSgPI/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EA%B8%B0%ED%9A%8D%EC%84%9C?node-id=0%3A1&t=4oNhm50y8EHSViC6-0">와글와글 기획서 피그마</a></li>
+    <li><a href="https://www.figma.com/file/4PGWOtRxC7JEnVcCLNHkZb/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0%3A1&t=yQYhyx45UD2AgizB-0">와글와글 와이어프레임</a></li>
+    <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-Feature-List-02ed1269361a44d1b806523f1b2f2300">와글와글 Feature List</a></li>
+    <li><a href="https://docs.google.com/spreadsheets/d/19_-njAe4ian8maKdF2sZPWeppiq4sHNqvRDEOaDxNIg/edit#gid=0">와글와글 Feature List Backlog(미완)</a></li>
   </ul>
-<h1>회의록</h1>
+<h1>📄 회의록</h1>
   <details>
     <summary>Week 01</summary>
     <ul>
@@ -19,11 +22,15 @@
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-1589e9770d674732b5a1ec11b35cd97f">Day03</a></li>
     </ul>
   </details>
-<h1>데일리스크럼</h1>
+<h1>🧘 데일리스크럼</h1>
   <details>
     <summary>Week 01</summary>
     <ul>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-02-d3e13d11061a4e28a9e8d0ab6ae6de1e">Day02</a></li>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-c44cac97ddb84e23a8a94c88ecc75c4b">Day03</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-04-7bdf6418bd3849ee828b5d392ec913eb">Day04</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-05-4f8df0fb218b4f96b75052fb5af921c3">Day04</a></li>
     </ul>
   </details>
+<h1>🧘‍♂️ 팀 주간 회고</h1>
+  <a href="https://enormous-iguanadon-33a.notion.site/Week01-41afe037b8a14c13869c4f17b5474a60">Week01. 기획 주</a>
