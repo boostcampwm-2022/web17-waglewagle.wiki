@@ -12,11 +12,11 @@
     <li><a href="https://www.figma.com/file/knXBuISIcLpyCXRvPpSgPI/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EA%B8%B0%ED%9A%8D%EC%84%9C?node-id=0%3A1&t=4oNhm50y8EHSViC6-0">와글와글 기획서 피그마</a></li>
     <li><a href="https://www.figma.com/file/4PGWOtRxC7JEnVcCLNHkZb/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0%3A1&t=yQYhyx45UD2AgizB-0">와글와글 와이어프레임</a></li>
     <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-Feature-List-02ed1269361a44d1b806523f1b2f2300">와글와글 Feature List</a></li>
-    <li><a href="https://docs.google.com/spreadsheets/d/19_-njAe4ian8maKdF2sZPWeppiq4sHNqvRDEOaDxNIg/edit#gid=0">와글와글 Feature List Backlog(미완)</a></li>
+    <li><a href="https://docs.google.com/spreadsheets/d/19_-njAe4ian8maKdF2sZPWeppiq4sHNqvRDEOaDxNIg/edit#gid=0">와글와글 Feature List Backlog</a></li>
   </ul>
 <h1>📄 회의록</h1>
   <details>
-    <summary>Week 01</summary>
+    <summary>Week 01. 기획 주</summary>
     <ul>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-02-f7ead3e62a184cc78f262b792dcbebe8">Day02</a></li>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-1589e9770d674732b5a1ec11b35cd97f">Day03</a></li>
@@ -24,12 +24,19 @@
   </details>
 <h1>🧘 데일리스크럼</h1>
   <details>
-    <summary>Week 01</summary>
+    <summary>Week 01. 기획 주</summary>
     <ul>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-02-d3e13d11061a4e28a9e8d0ab6ae6de1e">Day02</a></li>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-c44cac97ddb84e23a8a94c88ecc75c4b">Day03</a></li>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-04-7bdf6418bd3849ee828b5d392ec913eb">Day04</a></li>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-05-4f8df0fb218b4f96b75052fb5af921c3">Day04</a></li>
+    </ul>
+  </details>
+<h1>🧘‍♂️ 개인 주간 회고</h1>
+  <details>
+    <summary>Week 01. 기획 주</summary>
+    <ul>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Week01-bd95c42bc67748c49c43350c82013c9e">J022_김관경 개인 주간 회고</a></li>
     </ul>
   </details>
 <h1>🧘‍♂️ 팀 주간 회고</h1>
