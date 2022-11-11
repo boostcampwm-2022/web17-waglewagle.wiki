@@ -51,6 +51,7 @@
       <li><a href="https://enormous-iguanadon-33a.notion.site/Week01-bd95c42bc67748c49c43350c82013c9e">J022_김관경 개인 주간 회고</a></li>
       <li><a href="https://www.notion.so/Week01-J069_-4eb998d1907a46508a0e24234fbf695b">J069_문성현 개인 주간 회고</a></li>
       <li><a href="https://lsmvb.notion.site/Week01-J144_-07cf6eb035204010aecf70f9522f1b88">J144_이승민 개인 주간 회고</a></li>
+      <li><a href="https://www.notion.so/Week01-J026_-c3e73080ff9d481681c01b729aa5c1c7">J026_김대호 개인 주간 회고</a></li>
     </ul>
   </details>
   <details>
