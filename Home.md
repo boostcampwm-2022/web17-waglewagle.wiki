@@ -32,3 +32,5 @@
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-05-4f8df0fb218b4f96b75052fb5af921c3">Day04</a></li>
     </ul>
   </details>
+<h1>🧘‍♂️ 팀 주간 회고</h1>
+  <a href="https://enormous-iguanadon-33a.notion.site/Week01-41afe037b8a14c13869c4f17b5474a60">Week01. 기획 주</a>
