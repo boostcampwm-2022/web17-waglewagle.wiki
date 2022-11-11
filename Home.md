@@ -12,7 +12,7 @@
     <li><a href="https://www.figma.com/file/knXBuISIcLpyCXRvPpSgPI/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EA%B8%B0%ED%9A%8D%EC%84%9C?node-id=0%3A1&t=4oNhm50y8EHSViC6-0">와글와글 기획서 피그마</a></li>
     <li><a href="https://www.figma.com/file/4PGWOtRxC7JEnVcCLNHkZb/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0%3A1&t=yQYhyx45UD2AgizB-0">와글와글 와이어프레임</a></li>
     <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-Feature-List-02ed1269361a44d1b806523f1b2f2300">와글와글 Feature List</a></li>
-    <li><a href="https://docs.google.com/spreadsheets/d/19_-njAe4ian8maKdF2sZPWeppiq4sHNqvRDEOaDxNIg/edit#gid=0">와글와글 Feature List Backlog(미완)</a></li>
+    <li><a href="https://docs.google.com/spreadsheets/d/19_-njAe4ian8maKdF2sZPWeppiq4sHNqvRDEOaDxNIg/edit#gid=0">와글와글 Feature List Backlog</a></li>
   </ul>
 <h1>📄 회의록</h1>
   <details>
