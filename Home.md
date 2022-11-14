@@ -18,7 +18,7 @@
   <ul>
     <li><a href="https://enormous-iguanadon-33a.notion.site/Week02-7ebf4e556bfe4d759fead8801b92e961">2주차 스프린트 계획 회의록</a></li>
     <details>
-      <summary>2주차 데모 시나리오</summary>
+      <summary>2주차 데모 시나리오</summary>  
 ## 테스트 목적과 상황
 
 - 서버 구성, CI / CD 같은 인프라, API, DB 등 설계를 보여주면 어떨까? + 곁들여서 디자인 정도 (레이아웃 끝난다면)
