@@ -79,6 +79,7 @@
     <summary>Week 02. 개발 1주차</summary>
     <ul>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-02-afb66d8f079049d891180ec645780cca">Day02</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-84f4fd70d77345a0ba89e82adc12a2bf">Day03</a></li>
     </ul>
   </details>
 <h1>🧘‍♂️ 개인 주간 회고</h1>
