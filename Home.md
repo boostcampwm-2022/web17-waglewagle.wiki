@@ -1,7 +1,7 @@
 <h1><a href="https://enormous-iguanadon-33a.notion.site/Web17_undefined-2ae4ed3b6f6f46aaab80cd84e1eb93ef">Team undefined</a></h1>
 <h1>📏 팀 문화 & 규칙</h1>
   <details>
-    <summary>팀 복지 : 차량지원<summary>
+    <summary>팀 복지 : 차량지원</summary>
     <img src="https://user-images.githubusercontent.com/69471032/202074041-da91a700-e87a-4ce9-a380-41eb96044131.png" />
   </details>
   <ul>
