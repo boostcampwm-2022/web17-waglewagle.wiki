@@ -1,4 +1,3 @@
-<h1>📄 일간 회의록</h1>
   <h2>Week 01. 기획 주</h2>
   <ul>
     <li><a href="https://enormous-iguanadon-33a.notion.site/Day-02-f7ead3e62a184cc78f262b792dcbebe8">Day 02. 팀 그라운드 룰, 프로젝트 주제, 핵심 기능 선정</a></li>
