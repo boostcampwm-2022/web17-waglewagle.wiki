@@ -1,5 +1,9 @@
 <h1><a href="https://enormous-iguanadon-33a.notion.site/Web17_undefined-2ae4ed3b6f6f46aaab80cd84e1eb93ef">Team undefined</a></h1>
 <h1>📏 팀 문화 & 규칙</h1>
+  <details>
+    <summary><h2>🚗 팀 복지 : 차량지원</h2></summary>
+    <img src="https://user-images.githubusercontent.com/69471032/202074041-da91a700-e87a-4ce9-a380-41eb96044131.png" />
+  </details>
   <ul>
     <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-07-35c26baeac36434cbe2e3cc58454575a">팀 역할</a></li>
     <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-10-33da4cb11203488a9f422dccf4d10cb4">그라운드 룰</a></li>
@@ -17,6 +21,39 @@
 <h1>👟 주간 스프린트 계획 회의록</h1>
   <ul>
     <li><a href="https://enormous-iguanadon-33a.notion.site/Week02-7ebf4e556bfe4d759fead8801b92e961">2주차 스프린트 계획 회의록</a></li>
+    <details>
+      <summary>2주차 데모 시나리오</summary>  
+
+## 테스트 목적과 상황
+
+- 서버 구성, CI / CD 같은 인프라, API, DB 등 설계를 보여주면 어떨까? + 곁들여서 디자인 정도 (레이아웃 끝난다면)
+- API 서버와 클라이언트 서버가 통신이 된다.
+
+## 시나리오 진행에 필요한 데이터
+
+- API 명세
+- DB ERD
+- CI / CD 파이프라인
+- 서버 인프라 시각화 자료
+- 아무거나 Mock API (CORS랑 관련되면 좋겠다.)
+- (레이아웃)
+
+## 시나리오 진행에 필요한 조건
+
+- API 명세 작성
+- DB ERD 설계
+- CI / CD 파이프라인 설계
+- 서버 인프라 구축
+- 아무거나 Mock API 구현
+- (레이아웃 구현)
+
+## 시나리오 완료 시 보장하는 결과
+
+- API 서버와 클라이언트 HTTP 통신에 성공한다
+- MySQL 물리적 데이터 모델
+- 인프라 서버들 (CI / CD)
+- (클라이언트 화면)
+    </details>
   </ul>
 <h1>📄 회의록</h1>
   <details>
@@ -45,7 +82,9 @@
   <details>
     <summary>Week 02. 개발 1주차</summary>
     <ul>
-      <li><a href=""></a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-02-afb66d8f079049d891180ec645780cca">Day02</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-84f4fd70d77345a0ba89e82adc12a2bf">Day03</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-04-ae9026effc2d49cc94999540c14af742">Day04</a></li>
     </ul>
   </details>
 <h1>🧘‍♂️ 개인 주간 회고</h1>
