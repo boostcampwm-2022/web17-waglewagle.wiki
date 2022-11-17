@@ -61,6 +61,7 @@
     <ul>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-02-f7ead3e62a184cc78f262b792dcbebe8">Day02</a></li>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-1589e9770d674732b5a1ec11b35cd97f">Day03</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-05-306008cae31347dc9a09ddad7d40e373">Day05</a></li>
     </ul>
   </details>
   <details>
