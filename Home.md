@@ -1,9 +1,9 @@
 <h1>👨‍👩‍👦‍👦팀 소개</h1>
-  <h3>🚗 팀 복지 : 차량지원</h3>
+  <h2>🚗 팀 복지 : 차량지원</h2>
   <img src="https://user-images.githubusercontent.com/69471032/202074041-da91a700-e87a-4ce9-a380-41eb96044131.png" />
   🚗 빠른 이동이 생산성을 높입니다.
   
-  <h3>팀원 소개</h3>
+  <h2>팀원 소개</h2>
 
   <details>
     <summary>
