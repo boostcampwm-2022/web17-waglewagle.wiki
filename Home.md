@@ -84,6 +84,7 @@
     <ul>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-02-afb66d8f079049d891180ec645780cca">Day02</a></li>
       <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-84f4fd70d77345a0ba89e82adc12a2bf">Day03</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-04-ae9026effc2d49cc94999540c14af742">Day04</a></li>
     </ul>
   </details>
 <h1>🧘‍♂️ 개인 주간 회고</h1>
