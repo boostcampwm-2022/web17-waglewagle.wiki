@@ -2,11 +2,17 @@
   <h3>🚗 팀 복지 : 차량지원</h3>
   <img src="https://user-images.githubusercontent.com/69471032/202074041-da91a700-e87a-4ce9-a380-41eb96044131.png" />
   🚗 빠른 이동이 생산성을 높입니다.
+  
+  <h3>팀원 소개</h3>
 
-  <h2>팀 undefined 문화</h2>
-  <h3><a href="https://www.notion.so/undefined-ce58fab50af647ab90d79fdc115cd290">팀 문화</a></h3>
-  <h3><a href="https://www.notion.so/undefined-2022-11-07-35c26baeac36434cbe2e3cc58454575a">역할 및 책임</a></h3>
-  <h3><a href="https://www.notion.so/undefined-2022-11-10-33da4cb11203488a9f422dccf4d10cb4">그라운드 룰</a></h3>
+  <details>
+    <summary>
+      <h2>팀 undefined 문화</h2>
+    </summary>
+    <h3><a href="https://www.notion.so/undefined-ce58fab50af647ab90d79fdc115cd290">팀 문화</a></h3>
+    <h3><a href="https://www.notion.so/undefined-2022-11-07-35c26baeac36434cbe2e3cc58454575a">역할 및 책임</a></h3>
+    <h3><a href="https://www.notion.so/undefined-2022-11-10-33da4cb11203488a9f422dccf4d10cb4">그라운드 룰</a></h3>
+  </details>
 
   <h2>팀 개발 규칙</h2>
 
