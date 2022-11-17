@@ -67,7 +67,10 @@
   <details>
     <summary>Week 02. 개발 1주차</summary>
     <ul>
-      <li><a href=""></a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-01-d743f3715a8f4f8193e77549ffece700">Day01</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-02-CI-CD-d34ad58e1a2144cab5c46fbd6241ced9">Day02</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-03-DB-f91e3532e15c44e0aab0bfcba2ba70bf">Day03</a></li>
+      <li><a href="https://enormous-iguanadon-33a.notion.site/Day-04-API-aa2cf1b4e71a4cf59c5163e5e58a1302">Day04</a></li>
     </ul>
   </details>
 <h1>🧘 데일리스크럼</h1>
