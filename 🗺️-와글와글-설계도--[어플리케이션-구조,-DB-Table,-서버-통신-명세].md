@@ -1,5 +1,3 @@
-와글와글
-
 <h1>와글와글 어플리케이션 구조</h1>
   - 2주차 데모 발표 이후 추가 예정
 <h1><a href="https://enormous-iguanadon-33a.notion.site/DB-8c08293263ab409a988efab4c70679af">와글와글 DB Table</a></h1>
