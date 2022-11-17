@@ -18,7 +18,7 @@
     <li><a href="https://enormous-iguanadon-33a.notion.site/undefined-Feature-List-02ed1269361a44d1b806523f1b2f2300">와글와글 Feature List</a></li>
     <li><a href="https://docs.google.com/spreadsheets/d/19_-njAe4ian8maKdF2sZPWeppiq4sHNqvRDEOaDxNIg/edit#gid=0">와글와글 Feature List Backlog</a></li>
   </ul>
-<h1>📄 회의록</h1>
+<h1>📄 일간 회의록</h1>
   <details>
     <summary>Week 01. 기획 주</summary>
     <ul>
