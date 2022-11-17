@@ -14,11 +14,14 @@
     <h3><a href="https://www.notion.so/undefined-2022-11-10-33da4cb11203488a9f422dccf4d10cb4">그라운드 룰</a></h3>
   </details>
 
-  <h2>팀 개발 규칙</h2>
-
-  <h3><a href="https://www.notion.so/undefined-Github-2022-11-10-0d5fc63547a14682ba742d6dc1bfeb04">팀 undefined Github 규칙</a></h3>
-  <h3><a href="https://www.notion.so/2022-11-10-4ae811f0c30444bfa8dbc09853ce00d7">와글와글 개발환경</a></h3>
-  <h3><a href="https://www.notion.so/2022-11-10-83bb57aca67d43d99bbc046595825958">와글와글 코딩 컨벤션</a></h3>
+  <details>
+    <summary>
+      <h2>팀 개발 규칙</h2>
+    </summary>
+    <h3><a href="https://www.notion.so/undefined-Github-2022-11-10-0d5fc63547a14682ba742d6dc1bfeb04">팀 undefined Github 규칙</a></h3>
+    <h3><a href="https://www.notion.so/2022-11-10-4ae811f0c30444bfa8dbc09853ce00d7">와글와글 개발환경</a></h3>
+    <h3><a href="https://www.notion.so/2022-11-10-83bb57aca67d43d99bbc046595825958">와글와글 코딩 컨벤션</a></h3>
+  </details>
 
 <h1>🗺️ 프로젝트 소개</h1>
   <h3><a href="https://enormous-iguanadon-33a.notion.site/undefined-2022-11-08-80b9365099df4e30a88f13cc6e095cb2">와글와글 기획서</a></h3>
