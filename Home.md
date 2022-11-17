@@ -1,6 +1,7 @@
 <h1>👨‍👩‍👦‍👦팀 undefined 소개</h1>
-
-- 평균 나이 28세, 칙칙한 남정네들의 유쾌한 반란!
+  <aside>
+    ❗ 평균 나이 28세, 칙칙한 남정네들의 유쾌한 반란!
+  </aside>
 
   <h2>🚗 팀 복지 : 차량지원</h2>
   <img src="https://user-images.githubusercontent.com/69471032/202074041-da91a700-e87a-4ce9-a380-41eb96044131.png" />
