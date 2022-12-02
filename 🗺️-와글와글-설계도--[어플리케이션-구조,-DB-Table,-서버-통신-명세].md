@@ -30,6 +30,4 @@
   <h2>와글와글 API 명세</h2>
 
   ![image](https://user-images.githubusercontent.com/69471032/202503124-d91e5892-db25-4908-9526-da5c9bbec6d4.png)
-  
-  <h2>와글와글 Socket Event 명세</h2>
-  - 작성중
+ 
