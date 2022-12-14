@@ -13,6 +13,8 @@
 <ul>
 <li><a href="https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EC%A7%81%EC%A0%91-%EB%A7%8C%EB%93%A0-%EB%AC%BC%EB%A6%AC%EC%97%94%EC%A7%84%EC%9C%BC%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8B%9C%EA%B0%81%ED%99%94-%ED%95%98%EA%B8%B0">직접 만든 물리엔진으로 데이터 시각화 하기</a></li>
 <li><a href="https://github.com/boostcampwm-2022/web17-waglewagle/wiki/Trie-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1-%EA%B2%80%EC%83%89%EC%97%94%EC%A7%84-%EA%B5%AC%ED%98%84">Trie 자료구조를 통한 자동완성 검색엔진 구현</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%8F%84%EA%B5%AC%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0">개발자 도구를 활용한 성능 개선</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web17-waglewagle/wiki/UX%EB%A5%BC-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98">UX를 고려한 스크롤 애니메이션</a></li>
 </ul>
 <span style="font-size: 15px;">백엔드</span>
 </details>
