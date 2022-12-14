@@ -1,9 +1,8 @@
 # 😁 와글와글
 
-
 <details>
 <summary>
-<h3>🐚 기술적 도전들</h3>
+<h2>🐚 기술적 도전들</h2>
 </summary>
 <span style="font-size: 15px;">공통</span>
 <ul>
@@ -12,7 +11,8 @@
 </ul>
 <span style="font-size: 15px;">프론트엔드</span>
 <ul>
-<li><a href="https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EC%A7%81%EC%A0%91-%EB%A7%8C%EB%93%A0-%EB%AC%BC%EB%A6%AC%EC%97%94%EC%A7%84%EC%9C%BC%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8B%9C%EA%B0%81%ED%99%94-%ED%95%98%EA%B8%B0"></a></li>
+<li><a href="https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EC%A7%81%EC%A0%91-%EB%A7%8C%EB%93%A0-%EB%AC%BC%EB%A6%AC%EC%97%94%EC%A7%84%EC%9C%BC%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8B%9C%EA%B0%81%ED%99%94-%ED%95%98%EA%B8%B0">직접 만든 물리엔진으로 데이터 시각화 하기</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web17-waglewagle/wiki/Trie-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1-%EA%B2%80%EC%83%89%EC%97%94%EC%A7%84-%EA%B5%AC%ED%98%84">Trie 자료구조를 통한 자동완성 검색엔진 구현</a></li>
 </ul>
 <span style="font-size: 15px;">백엔드</span>
 </details>
