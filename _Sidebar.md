@@ -35,7 +35,9 @@
 
 [⚗️테스트 코드와 단단한 코드 구조](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C%EC%99%80-%EB%8B%A8%EB%8B%A8%ED%95%9C-%EC%BD%94%EB%93%9C-%EA%B5%AC%EC%A1%B0)
 
-[💽ORM과 데이터 정합성 유지하기](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/ORM%EA%B3%BC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%95%ED%95%A9%EC%84%B1-%EC%9C%A0%EC%A7%80%ED%95%98%EA%B8%B0)
+[💾ORM과 데이터 정합성 유지하기](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/ORM%EA%B3%BC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%95%ED%95%A9%EC%84%B1-%EC%9C%A0%EC%A7%80%ED%95%98%EA%B8%B0)
+
+[📈JPA를 활용한 개발 생산성 증대하기](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/JPA%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B0%9C%EB%B0%9C-%EC%83%9D%EC%82%B0%EC%84%B1-%EC%A6%9D%EB%8C%80%ED%95%98%EA%B8%B0)
 
 ### 개발 일지
 
