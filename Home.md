@@ -11,7 +11,7 @@
 
   |[J022_김관경](https://github.com/vangona)|[J026_김대호](https://github.com/HodaeSsi)|[J069_문성현](https://github.com/SunghyeonMoon)|[J144_이승민](https://github.com/aaa22220304)|
   |-|-|-|-|
-  |<img src="https://user-images.githubusercontent.com/69471032/202520969-506b7edd-f78d-42cd-9fff-c1de03491d17.png" width="150" />|<img src="https://user-images.githubusercontent.com/69471032/202520996-d4c66c3a-fa35-4893-894e-94c89c0e7081.png" width="150" />|<img src="https://user-images.githubusercontent.com/69471032/202519668-5d2d4fd2-fcda-4c8b-92d9-4925e96085fd.png" width="150" />|<img src="https://user-images.githubusercontent.com/69471032/202519655-b0129583-4d38-4e75-9c73-75d02c84bb93.png" width="150" />|
+  |<img src="https://github.com/vangona.png" width="150" />|<img src="https://avatars.githubusercontent.com/u/30151603?v=4" width="150" />|<img src="https://github.com/SunghyeonMoon.png" width="150" />|<img src="https://github.com/aaa22220304.png" width="150" />|
   |👑 미드|⚔️ 탑|🏹 원딜|🌿 정글|
   |프로젝트 리딩|백엔드 진행 리딩|프론트엔드 진행 리딩|전체 일정 관리|
   |프론트엔드 코드 품질 담당|백엔드 기능 개발 담당|프론트엔드 기능 개발 담당|백엔드 코드 품질 담당|
