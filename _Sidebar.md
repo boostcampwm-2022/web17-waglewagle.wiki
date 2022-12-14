@@ -1,7 +1,7 @@
-### <span style="font-size:250%;">😁 와글와글</span>
+## <span style="font-size:250%;">😁 와글와글</span>
 
 #### 와글와글 소개
-- [<sub>와글와글 소개</sub>](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EC%86%8C%EA%B0%9C)
+- [와글와글 소개](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EC%86%8C%EA%B0%9C)
 - [팀 undefined 그라운드 룰](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%F0%9F%91%91-%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
 - [와글와글 기획서](https://www.figma.com/file/4PGWOtRxC7JEnVcCLNHkZb/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=21%3A250&t=h49fe2jwTHCv6Xx6-1)
 - [팀 undefined의 멈추지 않는 아이디어 뱅크](https://enormous-iguanadon-33a.notion.site/48ec60f02d7c456592e5125d685f8142)
