@@ -14,11 +14,13 @@
 
 ### 🐚 기술적 도전들
 <b>공통</b>
+
 [📊데이터 기반의 근거있는 성능 개선](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B8%B0%EB%B0%98%EC%9D%98-%EA%B7%BC%EA%B1%B0%EC%9E%88%EB%8A%94-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
 
 [🗣️커뮤니케이션 발전해나가기](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98-%EB%B0%9C%EC%A0%84%ED%95%B4%EB%82%98%EA%B0%80%EA%B8%B0)
 
 <b>프론트엔드</b>
+
 [📺직접 만든 물리엔진으로 데이터 시각화 하기](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EC%A7%81%EC%A0%91-%EB%A7%8C%EB%93%A0-%EB%AC%BC%EB%A6%AC%EC%97%94%EC%A7%84%EC%9C%BC%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8B%9C%EA%B0%81%ED%99%94-%ED%95%98%EA%B8%B0)
 
 [🔍Trie 자료구조를 통한 자동완성 검색엔진 구현](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/Trie-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1-%EA%B2%80%EC%83%89%EC%97%94%EC%A7%84-%EA%B5%AC%ED%98%84)
@@ -28,6 +30,7 @@
 [📽️UX를 고려한 스크롤 애니메이션](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/UX%EB%A5%BC-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)
 
 <b>백엔드</b>
+
 [📶실시간 서비스 도전기](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%8F%84%EC%A0%84%EA%B8%B0)
 
 [⚗️테스트 코드와 단단한 코드 구조](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C%EC%99%80-%EB%8B%A8%EB%8B%A8%ED%95%9C-%EC%BD%94%EB%93%9C-%EA%B5%AC%EC%A1%B0)
