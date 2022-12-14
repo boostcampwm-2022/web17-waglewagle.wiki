@@ -1,4 +1,4 @@
-# 😁 와글와글
+<span style="font-size:250%;">😁 와글와글</span>
 
 ## 와글와글 소개
 - [와글와글 소개](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EC%86%8C%EA%B0%9C)
