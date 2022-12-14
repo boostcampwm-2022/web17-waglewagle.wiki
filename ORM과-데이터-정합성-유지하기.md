@@ -1,5 +1,3 @@
-![초대장 손글씨_글자 모아서대지 1](https://user-images.githubusercontent.com/82748285/207519126-7e966063-7a52-49d7-8d69-c601cdee011c.png)
-
 ## 😵‍💫 문제발생 : 객체 상태와 데이터베이스 상태 간의 차이 발생
 
 JPA를 통해 상태변경 쿼리문(JPQL)을 작성하고 해당 쿼리문의 정상 동작 여부를 확인하고자 디버깅을 통해 확인해보았는데, 예상하지 못한 상황에 마주치게 되었다.
@@ -24,9 +22,7 @@ public void changeMember(Long memberId) {
 
 가장 먼저, JPA (Hibernate)의 캐시 구조이다.
 
-![[https://www.tutorialspoint.com/hibernate/hibernate_caching.htm](https://www.tutorialspoint.com/hibernate/hibernate_caching.htm)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f47fdf0b-85bb-4c7c-8ec6-b400c0127570/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2022-12-12_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.55.18.png)
-
-[https://www.tutorialspoint.com/hibernate/hibernate_caching.htm](https://www.tutorialspoint.com/hibernate/hibernate_caching.htm)
+![](https://user-images.githubusercontent.com/82748285/207593135-1756e05c-2d6a-4cfb-a8f9-be2f89f2f232.png)
 
 Hibernate는 두 종류의 캐시를 사용할 수 있다.
 
@@ -48,7 +44,7 @@ Hibernate는 두 종류의 캐시를 사용할 수 있다.
 
 엔티티 매니저가 관리하는 객체, “엔티티”의 생명주기(엔티티 상태)는 아래와 같다.
 
-![JPA_3_2.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f6f2cf97-8bce-40dc-ace4-6627623b7abe/JPA_3_2.png)
+<img width="481" alt="JPA_3_2" src="https://user-images.githubusercontent.com/82748285/207594518-c7e5469c-9ca5-4014-9caa-9a73cd449836.png">
 
 1. 비영속(new/transient): 영속성 컨텍스트와 전혀 관계가 없는 상태
 2. 영속(managed): 영속성 컨텍스트에 저장된 상태(영속성 컨텍스트에 의해 관리되는 상태)
