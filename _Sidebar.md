@@ -1,5 +1,8 @@
 # 😁 와글와글
 
+## 와글와글 소개
+- [와글와글 소개](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EC%99%80%EA%B8%80%EC%99%80%EA%B8%80-%EC%86%8C%EA%B0%9C)
+
 ## 그라운드 룰
 - [팀 undefined 그라운드 룰](https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%F0%9F%91%91-%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
 
