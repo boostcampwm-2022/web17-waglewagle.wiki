@@ -17,4 +17,9 @@
 <li><a href="https://github.com/boostcampwm-2022/web17-waglewagle/wiki/UX%EB%A5%BC-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98">UX를 고려한 스크롤 애니메이션</a></li>
 </ul>
 <span style="font-size: 15px;">백엔드</span>
+<ul>
+<li><a href="https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%8F%84%EC%A0%84%EA%B8%B0">실시간 서비스 도전기</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web17-waglewagle/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C%EC%99%80-%EB%8B%A8%EB%8B%A8%ED%95%9C-%EC%BD%94%EB%93%9C-%EA%B5%AC%EC%A1%B0">테스트 코드와 단단한 코드 구조</a></li>
+<li><a href="https://github.com/boostcampwm-2022/web17-waglewagle/wiki/ORM%EA%B3%BC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%95%ED%95%A9%EC%84%B1-%EC%9C%A0%EC%A7%80%ED%95%98%EA%B8%B0">ORM과 데이터 정합성 유지하기</a></li>
+</ul>
 </details>
